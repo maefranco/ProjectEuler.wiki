@@ -17,3 +17,4 @@ Problem | Description
 10 | Find the sum of all the primes below two million
 11 | Find the greatest product of four adjacent numbers in the same direction (up, down, left, right, or diagonally) in the 20×20 grid found in file.txt
 12 | Find the value of the first triangle number to have over five hundred divisors
+13 | Find the first 10 digits of the sum of the 100 50-digit numbers found in file.txt
