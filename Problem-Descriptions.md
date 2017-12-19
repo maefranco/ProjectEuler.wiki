@@ -16,3 +16,4 @@ Problem | Description
 9 | There exists exactly one Pythagorean triplet for which a + b + c = 1000. Find the product _abc_
 10 | Find the sum of all the primes below two million
 11 | Find the greatest product of four adjacent numbers in the same direction (up, down, left, right, or diagonally) in the 20×20 grid found in file.txt
+12 | Find the value of the first triangle number to have over five hundred divisors
