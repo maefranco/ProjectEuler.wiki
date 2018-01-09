@@ -20,3 +20,4 @@ Problem | Description
 13 | Find the first 10 digits of the sum of the 100 50-digit numbers found in file.txt
 14 | Find the number under one million that produces the longest Collatz chain
 15 | Find the number of routes from the top left corner to the bottom right corner of a 20 x 20 grid
+16 | Find the sum of the digits of the number 2^1000
