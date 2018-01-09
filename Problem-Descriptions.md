@@ -21,3 +21,4 @@ Problem | Description
 14 | Find the number under one million that produces the longest Collatz chain
 15 | Find the number of routes from the top left corner to the bottom right corner of a 20 x 20 grid
 16 | Find the sum of the digits of the number 2^1000
+17 | Find the total sum of letters used if 1 - 1000 were written out in words
