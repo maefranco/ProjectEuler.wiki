@@ -23,3 +23,4 @@ Problem | Description
 16 | Find the sum of the digits of the number 2^1000
 17 | Find the total sum of letters used if 1 - 1000 were written out in words
 18 | Find the maximum total going from top to bottom of a triangle
+19 | Find the number of Sundays occurring on the first of the month during the twentieth century
